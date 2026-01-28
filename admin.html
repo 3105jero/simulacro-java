@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <h1>Dashboard Administrador</h1>  <section>
+    <h2>Agregar producto</h2>
+    <input id="productName" placeholder="Nombre del producto">
+    <input id="productPrice" type="number" placeholder="Precio">
+    <button onclick="addProduct()">Agregar</button>
+  </section>  <section>
+    <h2>Productos registrados</h2>
+    <ul id="productList"></ul>
+  </section>  <section>
+    <h2>Pedidos de clientes</h2>
+    <ul id="ordersList"></ul>
+    <button onclick="showOrders()">Ver pedidos</button>
+  </section>  <script src="js/admin.js"></script></body>
+</html>
